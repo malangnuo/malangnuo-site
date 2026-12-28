@@ -130,7 +130,7 @@ VirtualService
 
 이 방식에서는 DestinationRule이 subset을 정의하고, VirtualService가 어느 subset으로 요청을 보낼지 결정합니다.
 
-그루핀에서도 DestinationRule을 사용했지만, Blue/Green 트래픽 전환에는 subset을 이용한 전환 방식 대신 **Argo Rollouts가 active Service의 selector를 변경하는 방식**을 사용했습니다.
+그루핀의 Blue/Green 트래픽 전환에는 **Argo Rollouts가 active Service의 selector를 변경하는 방식**을 사용했습니다.
 
 클라이온에서는 DestinationRule의 subset을 활용한 트래픽 전환 방식을 경험했습니다. 같은 버전 전환이라도 어떤 계층에서 목적지를 바꾸는지에 따라 구성이 달라질 수 있었습니다.
 
